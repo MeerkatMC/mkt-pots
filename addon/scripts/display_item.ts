@@ -84,7 +84,7 @@ export class DisplayItem implements BlockCustomComponent {
     } else {
       // Lookup the item held and see if its attachable to the DisplayItem
       const display_item = this.display_items[mainhand.typeId];
-      if (display_item === null) return;
+      if (display_item === undefined) return;
 
       if (current_item != undefined && current_item != "empty") {
         // Check for "no change" condition for early exit
