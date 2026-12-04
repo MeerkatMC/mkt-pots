@@ -2,9 +2,9 @@
 	"format_version": 2,
 	"header": {
 		"name": "All the Pots",
-		"description": "All the Pots BP (v1.1.1)",
-		"uuid": "b9e40da5-1b06-4cd5-9b67-2df902f73d33",
-		"version": [1, 1, 1],
+		"description": "All the Pots BP (v1.1.2)",
+		"uuid": "ab56d589-59e0-4d67-bb5f-2d39c4e8ce53",
+		"version": [1, 1, 2],
 		"min_engine_version": [1, 21, 130]
 	},
 	"metadata": {
@@ -13,23 +13,23 @@
 	"modules": [
 		{
 			"description": "Behavior",
-			"version": [1, 1, 0],
-			"uuid": "be14916d-70cf-4258-b92c-4f4e2e7faf02",
+			"version": [1, 1, 2],
+			"uuid": "2778bd87-2240-43dd-b94a-1fcf0ddc1a1f",
 			"type": "data"
 		},
 		{
 			"description": "Script resources",
 			"language": "javascript",
 			"type": "script",
-			"uuid": "79b50eec-48bd-401a-a423-b0a741c4b098",
-			"version": [1, 1, 1],
+			"uuid": "d6c6d798-1b20-4bb8-ad98-e726ad57edeb",
+			"version": [1, 1, 2],
 			"entry": "scripts/main.js"
 		}
 	],
 	"dependencies": [
 		{
-			"uuid": "d7688098-3eaf-4334-9d97-47665904bad3",
-			"version": [1, 1, 1]
+			"uuid": "c74db30f-2e41-4262-9ad4-fb4101ddc0ba",
+			"version": [1, 1, 2]
 		},
 		{
 			"module_name": "@minecraft/server",
