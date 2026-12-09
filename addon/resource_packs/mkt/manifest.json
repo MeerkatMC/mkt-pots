@@ -2,10 +2,10 @@
 	"format_version": 2,
 	"header": {
 		"name": "All the Pots RP",
-		"description": "All the Pots RP (v1.1.3)",
-		"uuid": "a8bbce94-a114-43a2-8f9f-9f5b1a0ebbf4",
-		"version": [1, 1, 3],
-		"min_engine_version": [1, 21, 130]
+		"description": "All the Pots RP (v1.2.0)",
+		"uuid": "d2b92635-f74f-4712-95e3-c8e50ca34e1f",
+		"version": [1, 2, 0],
+		"min_engine_version": [1, 26, 60]
 	},
 	"metadata": {
 		"authors": ["Meerkat"]
@@ -14,8 +14,8 @@
 		{
 			"description": "All the Pots",
 			"type": "resources",
-			"uuid": "44093fb9-1252-4d15-89eb-a25fdaba3a09",
-			"version": [1, 1, 3]
+			"uuid": "b41a20ca-3505-4983-acdd-4eaee408f9d8",
+			"version": [1, 2, 0]
 		}
 	],
 	"capabilities": [ "pbr" ]
