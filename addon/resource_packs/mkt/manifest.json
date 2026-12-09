@@ -2,9 +2,9 @@
 	"format_version": 2,
 	"header": {
 		"name": "All the Pots RP",
-		"description": "All the Pots RP (v1.2.0)",
-		"uuid": "d2b92635-f74f-4712-95e3-c8e50ca34e1f",
-		"version": [1, 2, 0],
+		"description": "All the Pots RP (v1.2.1)",
+		"uuid": "f97269b3-7c74-4e5a-92f9-0597a20919ff",
+		"version": [1, 2, 1],
 		"min_engine_version": [1, 26, 60]
 	},
 	"metadata": {
@@ -14,8 +14,8 @@
 		{
 			"description": "All the Pots",
 			"type": "resources",
-			"uuid": "b41a20ca-3505-4983-acdd-4eaee408f9d8",
-			"version": [1, 2, 0]
+			"uuid": "0ef23dcc-383c-4258-b3bb-1bc27c28a6b4",
+			"version": [1, 2, 1]
 		}
 	],
 	"capabilities": [ "pbr" ]
